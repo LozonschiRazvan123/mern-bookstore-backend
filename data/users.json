@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@bookstore.com",
+      "password": "$2a$12$TtGxa0YpQivishgG67WE7uwRcRoBpdC5zDgNEHVTirXxaF7XGgXC2",
+      "role": "admin",
+      "name": "Administrator",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ]
+}
