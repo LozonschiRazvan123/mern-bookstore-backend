@@ -6,7 +6,10 @@ const stripe = require('stripe')("sk_test_51SNyVMRoOowPPWE8j6PI3vLuDPH2HOrQ4hmtj
 const app = express();
 const PORT = 3000;
 
-app.use(cors());
+app.use(cors({
+  origin: '*',
+  credentials: true
+}));
 app.use(express.json());
 
 const bcrypt = require('bcryptjs');
